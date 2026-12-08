@@ -1,6 +1,6 @@
-# Sistem Perpustakaan Digital Kampus (`app-perpustakaan`)
+# Sistem Perpustakaan CandaTawa (`app-perpustakaan`)
 
-Aplikasi web berbasis Laravel 12 untuk mengelola data buku, data anggota, serta transaksi peminjaman dan pengembalian buku pada perpustakaan kampus.
+Aplikasi web berbasis Laravel 12 untuk pencarian buku, mengelola data buku, data anggota, serta transaksi peminjaman dan pengembalian buku pada perpustakaan kampus serta tersedia denah perpustakaan.
 
 ## Cara Menjalankan Project Secara Lokal
 1. Clone repository: `git clone https://github.com/asyrnizhraa/app-perpustakaan.git`
@@ -14,7 +14,7 @@ Aplikasi web berbasis Laravel 12 untuk mengelola data buku, data anggota, serta 
 - **View** bertugas menampilkan antarmuka halaman web (HTML) kepada pengguna tanpa mencampur logika pemrosesan data di dalamnya.
 - **Controller** berfungsi sebagai penghubung yang menerima permintaan dari pengguna, meminta atau mengubah data lewat Model, lalu mengirimkannya ke View untuk ditampilkan.
 
-# Sistem Perpustakaan Digital Kampus (`app-perpustakaan`)
+# Sistem Perpustakaan CandaTawa (`app-perpustakaan`)
 
 Aplikasi manajemen perpustakaan berbasis **Laravel 12** yang mencakup pengelolaan data buku, kategori, anggota, sirkulasi peminjaman/pengembalian, autentikasi berbasis session dengan pembagian hak akses (`admin` & `petugas`), REST API, serta konsumsi API internal untuk Dashboard dan Laporan.
 
