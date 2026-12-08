@@ -5,9 +5,14 @@
     <title>@yield('title', 'Perpustakaan Kampus')</title>
     <style>
         body { font-family: sans-serif; margin: 0; }
-        nav { background: #1e293b; padding: 12px 24px; }
-        nav a { color: #cbd5e1; text-decoration: none; margin-right: 16px; }
+        nav { background: #1e293b; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; }
+        nav .brand { color: #fff; font-weight: bold; font-size: 16px; }
+        nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 16px; }
+        nav a { color: #cbd5e1; text-decoration: none; }
         nav a.active { color: #fff; font-weight: bold; }
+        nav .navbar-user { display: flex; align-items: center; gap: 12px; color: #cbd5e1; font-size: 14px; }
+        nav .btn-logout { background: none; border: 1px solid #cbd5e1; color: #cbd5e1; padding: 4px 10px; border-radius: 4px; cursor: pointer; font-size: 14px; }
+        nav .btn-logout:hover { background: #1e40af; color: #fff; }
         main { padding: 24px 40px; }
         table { border-collapse: collapse; width: 100%; margin-top: 16px; }
         th, td { border: 1px solid #ccc; padding: 8px 12px; text-align: left; }
