@@ -3,33 +3,38 @@
 @section('title', 'Tambah Kategori')
 
 @section('content')
-    <style>
-        .form-box { max-width: 500px; }
-        .form-box label { display: block; margin-top: 12px; font-weight: bold; }
-        .form-box input, .form-box textarea { width: 100%; padding: 6px; margin-top: 4px; }
-        .error { color: #b91c1c; font-size: 14px; margin-top: 4px; }
-    </style>
-
-    <div class="form-box">
-        <h1>Tambah Kategori</h1>
-        <p><a href="{{ route('categories.index') }}">&larr; Kembali ke daftar</a></p>
+    <div style="max-width: 520px;">
+        <h1>Tambah Kategori Buku</h1>
+        <p><a href="{{ route('categories.index') }}" style="color: #2563eb; text-decoration: none;">&larr; Kembali ke daftar kategori</a></p>
 
         <form action="{{ route('categories.store') }}" method="POST">
             @csrf
 
-            <label for="nama_kategori">Nama Kategori</label>
-            <input type="text" name="nama_kategori" id="nama_kategori" value="{{ old('nama_kategori') }}">
-            @error('nama_kategori')
-                <div class="error">{{ $message }}</div>
-            @enderror
+            <div style="margin-top: 14px;">
+                <label for="nama_kategori" style="display: block; font-weight: 600; margin-bottom: 6px;">Nama Kategori</label>
+                <input type="text" name="nama_kategori" id="nama_kategori" value="{{ old('nama_kategori') }}" placeholder="Contoh: Teknologi" autofocus>
+                @error('nama_kategori')
+                    <div style="color: #b91c1c; font-size: 13px; margin-top: 4px;">{{ $message }}</div>
+                @enderror
+            </div>
 
-            <label for="deskripsi">Deskripsi (opsional)</label>
-            <textarea name="deskripsi" id="deskripsi" rows="4">{{ old('deskripsi') }}</textarea>
-            @error('deskripsi')
-                <div class="error">{{ $message }}</div>
-            @enderror
+            <div style="margin-top: 14px;">
+                <label for="lokasi_rak" style="display: block; font-weight: 600; margin-bottom: 6px;">Lokasi Rak</label>
+                <input type="text" name="lokasi_rak" id="lokasi_rak" value="{{ old('lokasi_rak') }}" placeholder="Contoh: Rak D - Lantai 2 (Komputer & IT)">
+                @error('lokasi_rak')
+                    <div style="color: #b91c1c; font-size: 13px; margin-top: 4px;">{{ $message }}</div>
+                @enderror
+            </div>
 
-            <button type="submit" class="btn" style="margin-top: 20px;">Simpan</button>
+            <div style="margin-top: 14px;">
+                <label for="deskripsi" style="display: block; font-weight: 600; margin-bottom: 6px;">Deskripsi (Opsional)</label>
+                <textarea name="deskripsi" id="deskripsi" rows="3" placeholder="Keterangan singkat kategori...">{{ old('deskripsi') }}</textarea>
+                @error('deskripsi')
+                    <div style="color: #b91c1c; font-size: 13px; margin-top: 4px;">{{ $message }}</div>
+                @enderror
+            </div>
+
+            <button type="submit" class="btn" style="margin-top: 20px;">Simpan Kategori</button>
         </form>
     </div>
 @endsection

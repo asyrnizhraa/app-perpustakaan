@@ -19,11 +19,10 @@ Aplikasi web berbasis Laravel 12 untuk mengelola data buku, data anggota, serta 
 Aplikasi manajemen perpustakaan berbasis **Laravel 12** yang mencakup pengelolaan data buku, kategori, anggota, sirkulasi peminjaman/pengembalian, autentikasi berbasis session dengan pembagian hak akses (`admin` & `petugas`), REST API, serta konsumsi API internal untuk Dashboard dan Laporan.
 
 ## Akun Default (Seeder)
-| Role | Nama | Email | Password |
-|---|---|---|---|
-| Admin | Bambang Sutrisno | `admin@pens.ac.id` | `password` |
-| Petugas | Siti Rahmawati | `petugas1@pens.ac.id` | `password` |
-| Petugas | Ahmad Fauzi | `petugas2@pens.ac.id` | `password` |
+Role,Nama,Email,Password
+Admin,Asyarani,admin@puscata.ac.id,password
+Petugas 1,Eryll,petugas1@puscata.ac.id,password
+Petugas 2,Zuyaa,petugas2@puscata.ac.id,password
 
 ## Cara Instalasi & Menjalankan Project
 

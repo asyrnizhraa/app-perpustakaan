@@ -9,7 +9,7 @@
 
 ## Urutan Langkah Demo
 1. **Login Admin / Petugas**
-   - Buka `/login`, masuk dengan akun admin (`admin@pens.ac.id` / `password`).
+   - Buka `/login`, masuk dengan akun admin (`admin@puscata.ac.id` / `password`).
    - Tunjukkan redirect otomatis ke halaman Dashboard serta nama dan role user pada navbar.
 2. **Dashboard Statistik**
    - Tunjukkan 3 kartu statistik (Total Buku, Total Anggota, Peminjaman Aktif) yang diambil melalui `Http::get()` ke `GET /api/stats`.

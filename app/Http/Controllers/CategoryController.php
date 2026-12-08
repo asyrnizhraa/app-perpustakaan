@@ -2,7 +2,6 @@
 
 namespace App\Http\Controllers;
 
-use App\Http\Requests\StoreCategoryRequest;
 use App\Models\Category;
 use Illuminate\Http\Request;
 
@@ -20,14 +19,22 @@ class CategoryController extends Controller
         return view('categories.create');
     }
 
-    public function store(StoreCategoryRequest $request)
+    public function store(Request $request)
     {
-        $validated = $request->validated();
+        $validated = $request->validate([
+            'nama_kategori' => 'required|string|max:100|unique:categories,nama_kategori',
+            'deskripsi' => 'nullable|string',
+            'lokasi_rak' => 'nullable|string|max:50',
+        ], [
+            'nama_kategori.required' => 'Nama kategori wajib diisi.',
+            'nama_kategori.unique' => 'Nama kategori sudah ada.',
+            'lokasi_rak.max' => 'Lokasi rak maksimal 50 karakter.',
+        ]);
 
         Category::create($validated);
 
         return redirect()->route('categories.index')
-            ->with('success', "Kategori \"{$validated['nama_kategori']}\" berhasil ditambahkan.");
+            ->with('success', 'Kategori berhasil ditambahkan.');
     }
 
     public function edit(string $id)
@@ -42,14 +49,19 @@ class CategoryController extends Controller
         $category = Category::findOrFail($id);
 
         $validated = $request->validate([
-            'nama_kategori' => 'required|string|max:100',
+            'nama_kategori' => 'required|string|max:100|unique:categories,nama_kategori,' . $category->id,
             'deskripsi' => 'nullable|string',
+            'lokasi_rak' => 'nullable|string|max:50',
+        ], [
+            'nama_kategori.required' => 'Nama kategori wajib diisi.',
+            'nama_kategori.unique' => 'Nama kategori sudah ada.',
+            'lokasi_rak.max' => 'Lokasi rak maksimal 50 karakter.',
         ]);
 
         $category->update($validated);
 
         return redirect()->route('categories.index')
-            ->with('success', "Kategori \"{$validated['nama_kategori']}\" berhasil diperbarui.");
+            ->with('success', 'Kategori berhasil diperbarui.');
     }
 
     public function destroy(string $id)

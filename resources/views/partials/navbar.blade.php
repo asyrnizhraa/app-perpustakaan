@@ -1,5 +1,8 @@
 <nav>
-    <div class="brand">📚 Perpustakaan Digital Kampus</div>
+    <a href="{{ route('dashboard') }}" class="brand" style="padding: 0; background: none;">
+        <img src="{{ asset('images/logo.png') }}" alt="Perpustakaan Canda Tawa" style="height: 38px; border-radius: 6px; object-fit: cover; background: #f3ede2; padding: 2px 6px;">
+        <span>Perpustakaan Canda Tawa</span>
+    </a>
     @auth
         <ul>
             <li><a href="{{ route('dashboard') }}" class="{{ request()->routeIs('dashboard') ? 'active' : '' }}">Dashboard</a></li>

@@ -7,10 +7,9 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Category extends Model
 {
-    protected $fillable = ['nama_kategori', 'deskripsi'];
-
-    public function books(): HasMany
-    {
-        return $this->hasMany(Book::class);
-    }
+    protected $fillable = ['nama_kategori', 'deskripsi', 'lokasi_rak'];
+        public function books(): HasMany
+        {
+            return $this->hasMany(Book::class);
+        }
 }
