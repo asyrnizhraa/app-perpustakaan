@@ -21,9 +21,9 @@ Aplikasi manajemen perpustakaan berbasis **Laravel 12** yang mencakup pengelolaa
 ## Akun Default (Seeder)
 | Role | Nama | Email | Password |
 |---|---|---|---|
-| Admin | Bambang Sutrisno | `admin@pens.ac.id` | `password` |
-| Petugas | Siti Rahmawati | `petugas1@pens.ac.id` | `password` |
-| Petugas | Ahmad Fauzi | `petugas2@pens.ac.id` | `password` |
+| Admin | Asyarani | `admin@puscata.ac.id` | `password` |
+| Petugas | Eryll | `petugas1@puscata.ac.id` | `password` |
+| Petugas | Zuyaa | `petugas2@puscata.ac.id` | `password` |
 
 ## Cara Instalasi & Menjalankan Project
 
